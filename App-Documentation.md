@@ -28,12 +28,20 @@ A simple image gallery that fetches data from **Lorem Picsum** API.
 
 <img src="https://github.com/rashadtanjim/Documentation/screenshots/App.PNG" width="500px" />
 
+## Branch Description:
+1. Main/ Master branch is set for main production branch
+2. Development Branch is set for all development face
+3. Room-implementation Branch is for implementing local database
+4. api-implementation Branch is for API integration
+5. ci-cd-pipeline Branch is for creating automation (Not yet implemented) 
+
 ## Download Demo on Android
 Download the [APK file from here](https://github.com/rashadtanjim/Documentation/app-release-0.1.apk?raw=true)
 
 ## Libraries Used:
 - [Kotlin](https://kotlinlang.org/) - First class and official programming language for Android development.
 - [Coroutines](https://kotlinlang.org/docs/reference/coroutines-overview.html) - For asynchronous and thread handling 
+- [Room](https://developer.android.com/jetpack/androidx/releases/room) - FThe Room persistence library provides an abstraction layer over SQLite to allow for more robust database access while harnessing the full power of SQLite.
 - [Flow](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/) - A cold asynchronous data stream that sequentially emits values and completes normally or with an exception.
 - [Android Architecture Components](https://developer.android.com/topic/libraries/architecture) - Collection of libraries that help you design robust, testable, and maintainable apps.
   - [LiveData](https://developer.android.com/topic/libraries/architecture/livedata) - Data objects that notify views when the underlying database changes.
@@ -53,4 +61,4 @@ Download the [APK file from here](https://github.com/rashadtanjim/Documentation/
 <img src="https://github.com/rashadtanjim/Documentation/screenshots/jetpack.PNG" width="800px" height="450px" />
 
 
-## Developed By Md Rashad Tanjim - website: https://rashadtanjim.info/
+#### Developed By Md Rashad Tanjim - website: https://rashadtanjim.info/
