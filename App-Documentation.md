@@ -30,7 +30,7 @@
 
 <img src="https://github.com/rashadtanjim/Documentation/screenshots/App.PNG" width="500px" />
 
-## Branch Description:
+## Branch Description
 1. Main/ Master branch is set for main production branch
 2. Development Branch is set for all development face
 3. Room-implementation Branch is for implementing local database
@@ -40,7 +40,7 @@
 ## Download Demo on Android
 Download the [APK file from here](https://github.com/rashadtanjim/Documentation/app-release-0.1.apk?raw=true)
 
-## Libraries Used:
+## Libraries Used
 - [Kotlin](https://kotlinlang.org/) - First class and official programming language for Android development.
 - [Coroutines](https://kotlinlang.org/docs/reference/coroutines-overview.html) - For asynchronous and thread handling 
 - [Room](https://developer.android.com/jetpack/androidx/releases/room) - FThe Room persistence library provides an abstraction layer over SQLite to allow for more robust database access while harnessing the full power of SQLite.
@@ -64,3 +64,21 @@ Download the [APK file from here](https://github.com/rashadtanjim/Documentation/
 
 
 #### Developed By Md Rashad Tanjim - website: https://rashadtanjim.info/
+
+## License
+
+```
+   Copyright (C) 2021 MD RASHAD TANJIM
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
