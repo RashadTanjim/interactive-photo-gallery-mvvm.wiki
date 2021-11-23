@@ -1,1 +1,1 @@
-DEVELOPED BY MD RASHAD TANJIM
+Developed By Md Rashad Tanjim.
