@@ -5,7 +5,7 @@
 
 [Lorem Picsum](https://picsum.photos/): Lorem Picsum provides random or specific uploaded images as placeholders. Developers need to specify the desired image size (width & height) at the end of the request URL. Grayscale and blur effects can be applied to any image.
 
-[https://www.google.com/search?client=firefox-b-d&q=mvvm+architecture+android](MVVM Architecture): This guide encompasses best practices and recommended architecture for building robust, production-quality apps.
+[MVVM Architecture](https://developer.android.com/jetpack/guide): This guide encompasses best practices and recommended architecture for building robust, production-quality apps.
 
 ## Features
 1. Use https://picsum.photos to get a list of photos
