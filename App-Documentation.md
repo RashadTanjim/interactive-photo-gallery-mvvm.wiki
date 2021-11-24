@@ -65,7 +65,7 @@ Download the [APK file](https://github.com/RashadTanjim/Interactive-Photo-Galler
 - [MockK](https://mockk.io) - For Mocking and Unit Testing.
 - [Glide](https://github.com/bumptech/glide/) - Glide is a fast and efficient open-source media management and image loading framework for Android that wraps media decoding, memory, and disk caching, and resource pooling into a simple and easy to use interface.
 
-<img src="https://github.com/rashadtanjim/Documentation/screenshots/jetpack.PNG" width="800px" height="450px" />
+<img src="https://github.com/RashadTanjim/Interactive-Photo-Gallery-MVVM/blob/main/Documentation/Jetpack.png" width="800px" height="400px" />
 
 
 #### Developed By Md Rashad Tanjim - website: https://rashadtanjim.info/
