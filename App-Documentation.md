@@ -43,7 +43,7 @@
 5. ci-cd-pipeline Branch is for creating automation (Not yet implemented) 
 
 ## Download Demo on Android
-Download the [APK file from here](https://github.com/RashadTanjim/Interactive-Photo-Gallery-MVVM/blob/main/Documentation/app-release-0.1.0.aab?raw=true)
+Download the [APK file from here](https://github.com/RashadTanjim/Interactive-Photo-Gallery-MVVM/blob/main/Documentation/app-release-0.1.0.apk?raw=true)
 
 ## Libraries Used
 - [Kotlin](https://kotlinlang.org/) - First class and official programming language for Android development.
